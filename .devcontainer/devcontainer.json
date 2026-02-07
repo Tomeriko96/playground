@@ -4,6 +4,8 @@
     "dockerfile": "Dockerfile"
   },
   "remoteUser": "vscode",
-  "postCreateCommand": "curl -fsSL https://opencode.ai/install | bash"
+  "postCreateCommand": "curl -fsSL https://opencode.ai/install | bash",
+  "workspaceMount": "type=volume,source=markdown-docs-dev-workspace,target=/workspace",
+  "workspaceFolder": "/workspace"
 }
 
