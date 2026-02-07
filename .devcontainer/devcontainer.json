@@ -1,0 +1,9 @@
+{
+  "name": "markdown-docs-dev",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "vscode",
+  "postCreateCommand": "curl -fsSL https://opencode.ai/install | bash"
+}
+
